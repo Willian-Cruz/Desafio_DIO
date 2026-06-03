@@ -1,0 +1,19 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.tmp
+*.bak
+*.swp
+
+# Credenciais AWS (NUNCA versionar!)
+.aws/
+credentials
+*.pem
+*.key
+
+# IDEs
+.vscode/
+.idea/
+*.iml
